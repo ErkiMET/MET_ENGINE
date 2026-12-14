@@ -16,3 +16,4 @@ Requires CMake 4.2+ and a C++23 module-capable compiler (MSVC / Clang).
 cmake -B build
 cmake --build build
 ```
+If you ever decide to run this I recommend lowering your volume.

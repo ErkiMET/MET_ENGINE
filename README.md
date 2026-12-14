@@ -1,6 +1,6 @@
 # MET Engine
 
-Low-level software renderer and audio engine built from scratch in C++23 on the Win32 API.
+Simple software renderer and audio engine built from scratch in C++23 on the Win32 API.
 
 ![Gradient animation demo](demo/window.gif)
 
